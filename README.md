@@ -1,2 +1,2 @@
-# RandomBarChart
-konishiwa
+# RandomBarChartLab
+konichiwa
